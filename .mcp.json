@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "coreforge-cf10-db": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "coreforge-cf10-db"
+      ]
+    }
+  }
+}
